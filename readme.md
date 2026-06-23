@@ -82,3 +82,13 @@ No se presentaron dificultades significativas. El proceso fue directo: inicializ
 - **Colaboración:** Otros desarrolladores pueden entender rápidamente la estructura y contribuir sin confusiones.
 - **Mantenibilidad:** Cuando surgen errores o hay que hacer cambios, es mucho más fácil localizar archivos y entender el flujo si todo está organizado desde el principio.
 - **Buenas prácticas:** Refleja profesionalismo y prepara el proyecto para crecer sin necesidad de reestructuraciones costosas más adelante.
+
+/
+![alt text](image.png)
+
+/aprendices
+![alt text](image-1.png)
+
+/programas
+![alt text](image-2.png)
+
